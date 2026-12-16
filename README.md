@@ -8,7 +8,7 @@ Communication | Problem Solving | Aspiring Software Developer
 ## 🎓 Education
 - *10th Standard* – Shanthi Nikethan Higher Secondary School  
 - *12th Standard* – Shanthi Nikethan Higher Secondary School  
-- *Bachelor's Degree (3rd Year)* – KIT - Kalaignar Karunanidhi Institute of Technology  
+- *Bachelor's Degree (4th Year)* – KIT - Kalaignar Karunanidhi Institute of Technology  
 
 ---
 
